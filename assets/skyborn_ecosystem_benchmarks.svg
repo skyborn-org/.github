@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1020" viewBox="0 0 880 1020">
+  <title>Skyborn Pure-Rust Ecosystem Cross-Package Benchmark Highlights</title>
+  <rect x="0" y="0" width="880" height="1020" rx="12" fill="#ffffff"/>
+  <rect x="16" y="12" width="848" height="72" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="30" y="33" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Skyborn Pure-Rust Cross-Package Performance Highlights</text>
+  <text x="30" y="51" font-family="Arial, Helvetica, sans-serif" font-size="10.8" fill="#475569">Apple M5 (arm64, 10 CPU, 32 GB) &#183; v0.2.x on Python 3.13.18 vs. v0.1.0 (Python 3.12.16) &amp; Python libraries</text>
+  <g transform="translate(30, 60)">
+    <rect x="0" y="2" width="12" height="10" rx="2" fill="#1D4E89"/>
+    <rect x="14" y="2" width="12" height="10" rx="2" fill="#1B9E77"/>
+    <text x="32" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#0f172a">Pure-Rust v0.2.x</text>
+    <rect x="146" y="2" width="14" height="10" rx="2" fill="#94a3b8"/>
+    <text x="166" y="11" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">Baseline (v0.1.0 / external Python)</text>
+    <rect x="370" y="-1" width="114" height="16" rx="8" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+    <text x="427" y="10.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#D95F02">Median Speedup</text>
+    <rect x="498" y="-1" width="128" height="16" rx="8" fill="#ecfdf5" stroke="#1B9E77" stroke-width="0.9"/>
+    <text x="562" y="10.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1B9E77">v0.2 New / Rust-Only</text>
+  </g>
+  <rect x="16" y="96" width="848" height="408" rx="10" fill="#f8fafc" stroke="#1D4E89" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="30" y="119" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1D4E89">a  skyborn-backend (0.2.1): Kernel Speedups vs. External Python &amp; v0.1.0</text>
+  <text x="850" y="119" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#64748b">Log scale (ms) &#183; shorter is faster</text>
+  <rect x="26" y="167.0" width="826" height="32" rx="4" fill="#ffffff"/>
+  <rect x="26" y="235.0" width="826" height="32" rx="4" fill="#ffffff"/>
+  <rect x="26" y="303.0" width="826" height="32" rx="4" fill="#ffffff"/>
+  <rect x="26" y="371.0" width="826" height="32" rx="4" fill="#ffffff"/>
+  <rect x="26" y="439.0" width="826" height="32" rx="4" fill="#ffffff"/>
+  <line x1="296.00" y1="130.0" x2="296.00" y2="476.0" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="296.00" y="490.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">0.1</text>
+  <line x1="390.91" y1="130.0" x2="390.91" y2="476.0" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="390.91" y="490.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">1</text>
+  <line x1="485.83" y1="130.0" x2="485.83" y2="476.0" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="485.83" y="490.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">10</text>
+  <line x1="580.74" y1="130.0" x2="580.74" y2="476.0" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="580.74" y="490.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">100</text>
+  <line x1="675.66" y1="130.0" x2="675.66" y2="476.0" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="675.66" y="490.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">1000</text>
+  <line x1="742.00" y1="130.0" x2="742.00" y2="476.0" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="742.00" y="490.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">5000 ms</text>
+  <line x1="296.00" y1="476.0" x2="742.00" y2="476.0" stroke="#94a3b8" stroke-width="1"/>
+  <text x="284" y="146.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">MK Hamed-Rao (60×500)</text>
+  <text x="284" y="159.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">vs pymannkendall 1.4.3</text>
+  <rect x="296.00" y="137.5" width="76.07" height="10.5" rx="2" fill="#1D4E89"/>
+  <text x="377.07" y="146.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1D4E89">0.63 ms</text>
+  <rect x="296.00" y="151.5" width="341.99" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="642.99" y="160.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">400.96 ms</text>
+  <rect x="768" y="140.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="152.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">633.3×</text>
+  <text x="284" y="180.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">MK Original (60×2000)</text>
+  <text x="284" y="193.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">vs pymannkendall 1.4.3</text>
+  <rect x="296.00" y="171.5" width="134.07" height="10.5" rx="2" fill="#1D4E89"/>
+  <text x="435.07" y="180.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1D4E89">2.59 ms</text>
+  <rect x="296.00" y="185.5" width="395.41" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="686.41" y="194.2" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">1465.47 ms</text>
+  <rect x="768" y="174.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="186.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">566.9×</text>
+  <text x="284" y="214.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">MK Score/Var/Sen (60×2000)</text>
+  <text x="284" y="227.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">vs v0.1.0 Fortran/C</text>
+  <rect x="296.00" y="205.5" width="121.60" height="10.5" rx="2" fill="#1D4E89"/>
+  <text x="422.60" y="214.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1D4E89">1.91 ms</text>
+  <rect x="296.00" y="219.5" width="244.52" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="545.52" y="228.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">37.69 ms</text>
+  <rect x="768" y="208.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="220.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">19.73×</text>
+  <text x="284" y="248.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">GPI Gridded (8×32×64)</text>
+  <text x="284" y="261.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">vs tcpyPI 1.5.0 (2,048 prof)</text>
+  <rect x="296.00" y="239.5" width="142.66" height="10.5" rx="2" fill="#1D4E89"/>
+  <text x="443.66" y="248.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1D4E89">3.18 ms</text>
+  <rect x="296.00" y="253.5" width="244.26" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="545.26" y="262.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">37.45 ms</text>
+  <rect x="768" y="242.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="254.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">11.76×</text>
+  <text x="284" y="282.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">Bilinear Regrid ND (12×360×181)</text>
+  <text x="284" y="295.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">vs v0.1.0 Fortran/C</text>
+  <rect x="296.00" y="273.5" width="21.24" height="10.5" rx="2" fill="#1D4E89"/>
+  <text x="322.24" y="282.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1D4E89">0.17 ms</text>
+  <rect x="296.00" y="287.5" width="117.70" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="418.70" y="296.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">1.74 ms</text>
+  <rect x="768" y="276.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="288.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">10.38×</text>
+  <text x="284" y="316.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">Poisson Gridfill (73×144×12)</text>
+  <text x="284" y="329.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">vs v0.1.0 Cython (diff 0.0)</text>
+  <rect x="296.00" y="307.5" width="182.98" height="10.5" rx="2" fill="#1D4E89"/>
+  <text x="483.98" y="316.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1D4E89">8.47 ms</text>
+  <rect x="296.00" y="321.5" width="276.93" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="577.93" y="330.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">82.74 ms</text>
+  <rect x="768" y="310.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="322.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">9.77×</text>
+  <text x="284" y="350.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">DCAPE Grid (11×64×128)</text>
+  <text x="284" y="363.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">vs v0.1.0 Fortran/C</text>
+  <rect x="296.00" y="341.5" width="250.79" height="10.5" rx="2" fill="#1D4E89"/>
+  <text x="551.79" y="350.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1D4E89">43.88 ms</text>
+  <rect x="296.00" y="355.5" width="325.47" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="626.47" y="364.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">268.61 ms</text>
+  <rect x="768" y="344.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="356.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">6.12×</text>
+  <text x="284" y="384.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">Conservative Regrid (12×360×181)</text>
+  <text x="284" y="397.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">vs v0.1.0 Fortran/C</text>
+  <rect x="296.00" y="375.5" width="222.31" height="10.5" rx="2" fill="#1D4E89"/>
+  <text x="523.31" y="384.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1D4E89">21.99 ms</text>
+  <rect x="296.00" y="389.5" width="285.39" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="586.39" y="398.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">101.57 ms</text>
+  <rect x="768" y="378.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="390.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">4.62×</text>
+  <text x="284" y="418.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">CAPE Grid (11×64×128)</text>
+  <text x="284" y="431.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">vs v0.1.0 Fortran/C</text>
+  <rect x="296.00" y="409.5" width="282.56" height="10.5" rx="2" fill="#1D4E89"/>
+  <text x="583.56" y="418.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1D4E89">94.83 ms</text>
+  <rect x="296.00" y="423.5" width="344.33" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="645.33" y="432.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">424.44 ms</text>
+  <rect x="768" y="412.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="424.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">4.48×</text>
+  <text x="284" y="452.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">Baroclinic Growth (17×600)</text>
+  <text x="284" y="465.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">vs v0.1.0 Fortran/C</text>
+  <rect x="296.00" y="443.5" width="373.62" height="10.5" rx="2" fill="#1D4E89"/>
+  <text x="674.62" y="452.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1D4E89">863.70 ms</text>
+  <rect x="296.00" y="457.5" width="422.62" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="713.62" y="466.2" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">2835.54 ms</text>
+  <rect x="768" y="446.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="458.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">3.28×</text>
+  <rect x="16" y="516" width="848" height="224" rx="10" fill="#f8fafc" stroke="#1B9E77" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="30" y="539" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#1B9E77">b  skyborn-plot (0.2.0): Pure-Rust Geometry &amp; Curly-Vector Acceleration</text>
+  <text x="850" y="539" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#64748b">Log scale (ms) &#183; vs. v0.1.0</text>
+  <rect x="26" y="586.0" width="826" height="31" rx="4" fill="#ffffff"/>
+  <rect x="26" y="652.0" width="826" height="31" rx="4" fill="#ffffff"/>
+  <line x1="296.00" y1="550.0" x2="296.00" y2="721.0" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="296.00" y="735.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">0.005</text>
+  <line x1="385.20" y1="550.0" x2="385.20" y2="721.0" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="385.20" y="735.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">0.05</text>
+  <line x1="474.40" y1="550.0" x2="474.40" y2="721.0" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="474.40" y="735.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">0.5</text>
+  <line x1="563.60" y1="550.0" x2="563.60" y2="721.0" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="563.60" y="735.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">5</text>
+  <line x1="652.80" y1="550.0" x2="652.80" y2="721.0" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="652.80" y="735.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">50</text>
+  <line x1="742.00" y1="550.0" x2="742.00" y2="721.0" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3 3"/>
+  <text x="742.00" y="735.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.8" fill="#475569">500 ms</text>
+  <line x1="296.00" y1="721.0" x2="742.00" y2="721.0" stroke="#94a3b8" stroke-width="1"/>
+  <text x="284" y="566.2" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">contour_build_arrow_segments (200)</text>
+  <text x="284" y="578.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">diff 0.0 vs v0.1.0</text>
+  <rect x="296.00" y="557.5" width="28.59" height="10.5" rx="2" fill="#1B9E77"/>
+  <text x="329.59" y="566.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1B9E77">0.0105 ms</text>
+  <rect x="296.00" y="571.5" width="152.98" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="453.98" y="580.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">0.26 ms</text>
+  <rect x="768" y="560.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="572.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">24.80×</text>
+  <text x="284" y="599.2" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">trace_ncl_glyphs (400 batch)</text>
+  <text x="284" y="611.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">Rust batch vs v0.1.0 loop</text>
+  <rect x="296.00" y="590.5" width="172.96" height="10.5" rx="2" fill="#1B9E77"/>
+  <text x="473.96" y="599.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1B9E77">0.43 ms</text>
+  <rect x="296.00" y="604.5" width="241.88" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="542.88" y="613.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">2.57 ms</text>
+  <rect x="768" y="593.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="605.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">5.92×</text>
+  <text x="284" y="632.2" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">thin_display_candidates (5000)</text>
+  <text x="284" y="644.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">exact index match</text>
+  <rect x="296.00" y="623.5" width="186.20" height="10.5" rx="2" fill="#1B9E77"/>
+  <text x="487.20" y="632.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1B9E77">0.61 ms</text>
+  <rect x="296.00" y="637.5" width="223.63" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="524.63" y="646.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">1.61 ms</text>
+  <rect x="768" y="626.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="638.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">2.63×</text>
+  <text x="284" y="665.2" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">curly_vector Agg E2E (73×144)</text>
+  <text x="284" y="677.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">full Matplotlib Agg render</text>
+  <rect x="296.00" y="656.5" width="347.19" height="10.5" rx="2" fill="#1B9E77"/>
+  <text x="648.19" y="665.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1B9E77">39.02 ms</text>
+  <rect x="296.00" y="670.5" width="361.87" height="10.5" rx="2" fill="#94a3b8"/>
+  <text x="662.87" y="679.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">56.99 ms</text>
+  <rect x="768" y="659.0" width="76" height="19" rx="9.5" fill="#fff7ed" stroke="#D95F02" stroke-width="0.9"/>
+  <text x="806" y="671.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#D95F02">1.46×</text>
+  <text x="284" y="698.2" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">curly_vector ref_length_px (2-panel)</text>
+  <text x="284" y="710.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#475569">cross-panel key scaling (36×72)</text>
+  <rect x="296.00" y="695.5" width="368.04" height="10.5" rx="2" fill="#1B9E77"/>
+  <text x="669.04" y="704.2" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#1B9E77">66.84 ms</text>
+  <rect x="768" y="692.0" width="76" height="19" rx="9.5" fill="#ecfdf5" stroke="#1B9E77" stroke-width="0.9"/>
+  <text x="806" y="704.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#1B9E77">v0.2 New</text>
+  <rect x="16" y="752" width="848" height="232" rx="10" fill="#f8fafc" stroke="#2E86AB" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="30" y="775" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#2E86AB">c  skyborn-spharm (0.2.0): Live S2N C-Order Transform Timings &amp; Spectral Precision</text>
+  <text x="850" y="775" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#64748b">float32 warmed median (f64 round-trip err 4.03e-16)</text>
+  <rect x="28" y="790" width="824" height="26" rx="5" fill="#e0f2fe"/>
+  <text x="38" y="806.5" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1D4E89">Grid &amp; Batch (S2N C-order)</text>
+  <text x="315" y="806.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1D4E89">grdtospec</text>
+  <text x="440" y="806.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1D4E89">spectogrd</text>
+  <text x="560" y="806.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1D4E89">getvrtdivspec</text>
+  <text x="677" y="806.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1D4E89">getuv</text>
+  <text x="790" y="806.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1D4E89">Round-Trip Err</text>
+  <text x="38" y="833.8" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">2.5° Regular (73×144, nt=64)</text>
+  <text x="315" y="833.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">1.18 ms</text>
+  <text x="440" y="833.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">0.84 ms</text>
+  <text x="560" y="833.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">2.92 ms</text>
+  <text x="677" y="833.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">1.82 ms</text>
+  <text x="790" y="833.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.0" fill="#475569">1.49e-08</text>
+  <rect x="28" y="843.5" width="824" height="24" rx="4" fill="#ffffff"/>
+  <text x="38" y="859.3" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">1.0° Regular (181×360, nt=96)</text>
+  <text x="315" y="859.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">11.94 ms</text>
+  <text x="440" y="859.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">9.68 ms</text>
+  <text x="560" y="859.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">40.41 ms</text>
+  <text x="677" y="859.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">32.05 ms</text>
+  <text x="790" y="859.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.0" fill="#475569">7.77e-09</text>
+  <text x="38" y="884.8" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">0.5° Regular (361×720, nt=32)</text>
+  <text x="315" y="884.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">21.11 ms</text>
+  <text x="440" y="884.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">19.41 ms</text>
+  <text x="560" y="884.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">76.73 ms</text>
+  <text x="677" y="884.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">59.72 ms</text>
+  <text x="790" y="884.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.0" fill="#475569">5.82e-09</text>
+  <rect x="28" y="894.5" width="824" height="24" rx="4" fill="#ffffff"/>
+  <text x="38" y="910.3" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">F160 Gaussian (160×320, nt=96)</text>
+  <text x="315" y="910.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">10.52 ms</text>
+  <text x="440" y="910.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">8.35 ms</text>
+  <text x="560" y="910.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">33.75 ms</text>
+  <text x="677" y="910.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">23.32 ms</text>
+  <text x="790" y="910.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.0" fill="#475569">9.42e-09</text>
+  <text x="38" y="935.8" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">O80 Reduced (27,840 pts, nt=32)</text>
+  <text x="315" y="935.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">3.86 ms</text>
+  <text x="440" y="935.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">3.77 ms</text>
+  <text x="560" y="935.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">N/A (scalar)</text>
+  <text x="677" y="935.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">N/A (scalar)</text>
+  <rect x="742" y="923.2" width="96" height="17.5" rx="8.5" fill="#ecfdf5" stroke="#1B9E77" stroke-width="0.8"/>
+  <text x="790" y="935.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#1B9E77">6.54e-03*</text>
+  <rect x="28" y="945.5" width="824" height="24" rx="4" fill="#ffffff"/>
+  <text x="38" y="961.3" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#0f172a">F480 Gaussian (960×1920, nt=8)</text>
+  <text x="315" y="961.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">70.47 ms</text>
+  <text x="440" y="961.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#2E86AB">149.09 ms</text>
+  <text x="560" y="961.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">421.09 ms</text>
+  <text x="677" y="961.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#334155">498.84 ms</text>
+  <rect x="742" y="948.7" width="96" height="17.5" rx="8.5" fill="#ecfdf5" stroke="#1B9E77" stroke-width="0.8"/>
+  <text x="790" y="960.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#1B9E77">3.53e-09*</text>
+  <text x="30" y="1004" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#64748b">* Green badges denote Pure-Rust capabilities unavailable in legacy SPHEREPACK 3.2 (reduced Gaussian O80 &amp; F480 without int32 overflow). Source: benchmarks_v02.json</text>
+</svg>

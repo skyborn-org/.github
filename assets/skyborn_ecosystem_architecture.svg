@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="570" viewBox="0 0 880 570">
+  <title>Skyborn Pure-Rust Ecosystem Architecture</title>
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 2 2 L 10 6 L 2 10 z" fill="#1D4E89"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 2 2 L 10 6 L 2 10 z" fill="#2E86AB"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 2 2 L 10 6 L 2 10 z" fill="#1B9E77"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="570" rx="12" fill="#ffffff"/>
+  <rect x="16" y="12" width="848" height="50" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="30" y="33" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Skyborn Pure-Rust Ecosystem Architecture</text>
+  <text x="30" y="51" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#475569">Pure-Python research frontend backed by three Pure-Rust native cores + optional CDO wrapper (Python 3.9&#8211;3.15)</text>
+  <rect x="16" y="74" width="848" height="122" rx="10" fill="#f8fafc" stroke="#1D4E89" stroke-width="1.5"/>
+  <rect x="30" y="86" width="132" height="22" rx="11" fill="#dbeafe" stroke="#1D4E89" stroke-width="0.9"/>
+  <text x="96" y="100.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1D4E89">UNIFIED FRONTEND</text>
+  <text x="174" y="102" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1D4E89">Skyborn</text>
+  <text x="242" y="101.5" font-family="Menlo, Monaco, Consolas, monospace" font-size="11" fill="#475569">(import skyborn)</text>
+  <rect x="698" y="85" width="150" height="24" rx="6" fill="#1D4E89"/>
+  <text x="773" y="100.8" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#ffffff">pip install skyborn</text>
+  <text x="30" y="125" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#334155">Pure-Python NumPy &amp; xarray scientific interface (py3-none-any): lazy-loading unified API across diagnostics, transforms &amp; plotting</text>
+  <rect x="30.0" y="139" width="58" height="25" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="59.0" y="155.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0f172a">calc</text>
+  <rect x="100.0" y="139" width="98" height="25" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="149.0" y="155.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0f172a">windspharm</text>
+  <rect x="210.0" y="139" width="50" height="25" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="235.0" y="155.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0f172a">ROF</text>
+  <rect x="272.0" y="139" width="66" height="25" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="305.0" y="155.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0f172a">interp</text>
+  <rect x="350.0" y="139" width="74" height="25" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="387.0" y="155.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0f172a">gridfill</text>
+  <rect x="436.0" y="139" width="54" height="25" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="463.0" y="155.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0f172a">plot</text>
+  <rect x="502.0" y="139" width="70" height="25" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="537.0" y="155.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0f172a">spharm</text>
+  <rect x="584.0" y="139" width="164" height="25" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="666.0" y="155.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0f172a">emergent_constraints</text>
+  <rect x="760.0" y="139" width="88" height="25" rx="5" fill="#fff7ed" stroke="#D95F02" stroke-width="1"/>
+  <text x="804.0" y="155.3" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#9a3412">cdo (opt.)</text>
+  <text x="30" y="184" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#64748b">Re-exports Pure-Rust acceleration seamlessly through skyborn.calc, skyborn.interp, skyborn.gridfill, skyborn.spharm &amp; skyborn.plot</text>
+  <line x1="152" y1="196" x2="152" y2="220" stroke="#1D4E89" stroke-width="1.8" marker-end="url(#arr-navy)"/>
+  <line x1="440" y1="196" x2="440" y2="220" stroke="#2E86AB" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <line x1="728" y1="196" x2="728" y2="220" stroke="#1B9E77" stroke-width="1.8" marker-end="url(#arr-green)"/>
+  <rect x="16" y="224" width="272" height="204" rx="10" fill="#ffffff" stroke="#1D4E89" stroke-width="1.4"/>
+  <path d="M 26 224 H 278 Q 288 224 288 234 V 270 H 16 V 234 Q 16 224 26 224 Z" fill="#eff6ff"/>
+  <line x1="16" y1="270" x2="288" y2="270" stroke="#1D4E89" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="30" y="245" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1D4E89">skyborn-backend</text>
+  <text x="30" y="261" font-family="Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#475569">skybornbackend._backend_rs</text>
+  <rect x="206" y="234" width="70" height="18" rx="9" fill="#1D4E89"/>
+  <text x="241" y="246.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="700" fill="#ffffff">PURE RUST</text>
+  <circle cx="33" cy="286.4" r="2.3" fill="#1D4E89"/>
+  <text x="41" y="290" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">PyO3 + Rayon multi-core workspace</text>
+  <circle cx="33" cy="304.9" r="2.3" fill="#1D4E89"/>
+  <text x="41" y="308.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">7 crates: core, gridfill, interp,</text>
+  <text x="41" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">stats, thermo, dynamics, py</text>
+  <circle cx="33" cy="341.9" r="2.3" fill="#1D4E89"/>
+  <text x="41" y="345.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">Multidim Mann&#8211;Kendall &amp; Theil&#8211;Sen</text>
+  <circle cx="33" cy="360.4" r="2.3" fill="#1D4E89"/>
+  <text x="41" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">GPI, CAPE/DCAPE, SRH &amp; Lanczos</text>
+  <circle cx="33" cy="378.9" r="2.3" fill="#1D4E89"/>
+  <text x="41" y="382.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">Gridfill, vinth2p, regrid, causality</text>
+  <rect x="30" y="396" width="244" height="22" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="152.0" y="410.5" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0f172a">pip install skyborn-backend</text>
+  <rect x="304" y="224" width="272" height="204" rx="10" fill="#ffffff" stroke="#2E86AB" stroke-width="1.4"/>
+  <path d="M 314 224 H 566 Q 576 224 576 234 V 270 H 304 V 234 Q 304 224 314 224 Z" fill="#f0f9ff"/>
+  <line x1="304" y1="270" x2="576" y2="270" stroke="#2E86AB" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="318" y="245" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#2E86AB">skyborn-spharm</text>
+  <text x="318" y="261" font-family="Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#475569">skybornspharm._spharm_rs</text>
+  <rect x="494" y="234" width="70" height="18" rx="9" fill="#2E86AB"/>
+  <text x="529" y="246.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="700" fill="#ffffff">PURE RUST</text>
+  <circle cx="321" cy="286.4" r="2.3" fill="#2E86AB"/>
+  <text x="329" y="290" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">faer SIMD + realfft + Rayon</text>
+  <circle cx="321" cy="304.9" r="2.3" fill="#2E86AB"/>
+  <text x="329" y="308.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">2 crates: spharm-math, spharm-core</text>
+  <circle cx="321" cy="323.4" r="2.3" fill="#2E86AB"/>
+  <text x="329" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">Regular &amp; Gaussian grid transforms</text>
+  <circle cx="321" cy="341.9" r="2.3" fill="#2E86AB"/>
+  <text x="329" y="345.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">ECMWF reduced grids (O80&#8211;O1280)</text>
+  <circle cx="321" cy="360.4" r="2.3" fill="#2E86AB"/>
+  <text x="329" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">Native f32 &amp; f64 (f64 Legendre)</text>
+  <circle cx="321" cy="378.9" r="2.3" fill="#2E86AB"/>
+  <text x="329" y="382.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">Zero-copy C-order &amp; S2N grids</text>
+  <rect x="318" y="396" width="244" height="22" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="440.0" y="410.5" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0f172a">pip install skyborn-spharm</text>
+  <rect x="592" y="224" width="272" height="204" rx="10" fill="#ffffff" stroke="#1B9E77" stroke-width="1.4"/>
+  <path d="M 602 224 H 854 Q 864 224 864 234 V 270 H 592 V 234 Q 592 224 602 224 Z" fill="#ecfdf5"/>
+  <line x1="592" y1="270" x2="864" y2="270" stroke="#1B9E77" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="606" y="245" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1B9E77">skyborn-plot</text>
+  <text x="606" y="261" font-family="Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#475569">skybornplot._plot_rs</text>
+  <rect x="782" y="234" width="70" height="18" rx="9" fill="#1B9E77"/>
+  <text x="817" y="246.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="700" fill="#ffffff">PURE RUST</text>
+  <circle cx="609" cy="286.4" r="2.3" fill="#1B9E77"/>
+  <text x="617" y="290" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">PyO3 native geometry engine</text>
+  <circle cx="609" cy="304.9" r="2.3" fill="#1B9E77"/>
+  <text x="617" y="308.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">2 crates: core + skybornplot-py</text>
+  <circle cx="609" cy="323.4" r="2.3" fill="#1B9E77"/>
+  <text x="617" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">NCL-style curly_vector &amp; keys</text>
+  <circle cx="609" cy="341.9" r="2.3" fill="#1B9E77"/>
+  <text x="617" y="345.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">ref_length_px cross-panel scaling</text>
+  <circle cx="609" cy="360.4" r="2.3" fill="#1B9E77"/>
+  <text x="617" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">arrow_contour &amp; clabel avoidance</text>
+  <circle cx="609" cy="378.9" r="2.3" fill="#1B9E77"/>
+  <text x="617" y="382.5" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#1e293b">shadow_contourf &amp; scatter</text>
+  <rect x="606" y="396" width="244" height="22" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="728.0" y="410.5" text-anchor="middle" font-family="Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0f172a">pip install skyborn-plot</text>
+  <rect x="16" y="442" width="416" height="78" rx="10" fill="#fff7ed" stroke="#D95F02" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <rect x="30" y="454" width="72" height="19" rx="9.5" fill="#D95F02"/>
+  <text x="66" y="466.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">OPTIONAL</text>
+  <text x="112" y="468" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#9a3412">Skyborn-cdo</text>
+  <text x="200" y="467.5" font-family="Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#7c2d12">(skyborn_cdo)</text>
+  <text x="30" y="489" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#334155">Prebuilt Climate Data Operators (CDO) wrapper for Linux, macOS &amp; Windows</text>
+  <text x="30" y="507" font-family="Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#9a3412">pip install "skyborn[cdo]"   |   pip install skyborn-cdo</text>
+  <rect x="448" y="442" width="416" height="78" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+  <rect x="462" y="454" width="78" height="19" rx="9.5" fill="#475569"/>
+  <text x="501" y="466.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">TUTORIALS</text>
+  <text x="550" y="468" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#0f172a">skyborn-tutorials</text>
+  <text x="462" y="489" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#334155">End-to-end Jupyter notebooks, climate diagnostics &amp; publication figure gallery</text>
+  <text x="462" y="507" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#1D4E89">Documentation: https://skyborn.readthedocs.io/</text>
+  <rect x="16" y="532" width="848" height="26" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.9"/>
+  <text x="440" y="549" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#475569">Zero gfortran / C / Cython build dependencies &#183; Self-contained wheels (Linux, macOS, Windows) &#183; Python 3.9&#8211;3.15</text>
+</svg>
